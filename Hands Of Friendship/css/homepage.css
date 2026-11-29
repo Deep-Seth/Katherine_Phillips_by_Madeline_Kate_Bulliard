@@ -1,0 +1,27 @@
+a:hover{
+    color:blue;
+}
+a{
+    color:inherit;
+}
+#Katherine_potrait{
+  flex:1;
+  position: relative;
+  float: left;
+  width: 40%;
+  padding: 10px;
+  border-style: solid;
+}
+#Katherine_intro_text{
+    flex:1;
+    position:relative;
+    float:right;
+    width: 50%;
+    height: 100%;
+    padding:3%;
+    font-family: cursive;
+    font-size:xx-large;
+    color: #1A1A1A;
+    background-color: rgba(255, 255, 255, 0.65); /* White background at 85% opacity */
+    box-shadow:  0 10px 10px rgba(0, 0, 0, 0.1); /* Optional: subtle shadow for depth */
+}
